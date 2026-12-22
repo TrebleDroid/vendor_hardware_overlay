@@ -153,3 +153,4 @@ config_is_powerbutton_fps
 config_voice_capable
 config_sms_capable
 config_mobile_data_capable
+config_wifi_framework_enable_associated_network_selection

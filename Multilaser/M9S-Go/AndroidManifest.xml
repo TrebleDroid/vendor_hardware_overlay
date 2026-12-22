@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+        package="me.phh.treble.overlay.multilaser.m9sgo"
+        android:versionCode="1"
+        android:versionName="1.0">
+        <!-- Exact fingerprint, no + pattern: the LineageOS 17.1 GSI compares this value for equality.
+             V5_20200817 is the only firmware known for this tablet. -->
+        <overlay android:targetPackage="android"
+                android:requiredSystemPropertyName="ro.vendor.build.fingerprint"
+                android:requiredSystemPropertyValue="Multilaser/M9S-Go/ML-JI09-M9S-GO:8.1.0/V5_20200817/main_4:user/release-keys"
+                android:priority="817"
+                android:isStatic="true" />
+</manifest>
