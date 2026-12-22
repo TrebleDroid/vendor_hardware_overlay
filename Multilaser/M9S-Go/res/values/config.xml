@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 	<!-- While connected, Android 10 scans for a better access point, every 20 s at first and
-	     backing off to 160 s. Each scan drops packets on this tablet's Xradio Wi-Fi and freezes
+	     backing off to 160 s. On this tablet's Xradio Wi-Fi the scans drop packets and freeze
 	     WebRTC video. False skips those scans while connected; they still run when disconnected. -->
 	<bool name="config_wifi_framework_enable_associated_network_selection">false</bool>
 </resources>
